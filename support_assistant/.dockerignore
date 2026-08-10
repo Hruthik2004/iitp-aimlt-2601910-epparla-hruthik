@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+chroma_db/
+test_smoke.py
+.git

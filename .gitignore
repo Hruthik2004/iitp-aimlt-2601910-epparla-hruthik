@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+data_pipeline/raw_books.csv
+data_pipeline/clean_books.csv
+data_pipeline/zepto.db
+support_assistant/chroma_db/
+.DS_Store

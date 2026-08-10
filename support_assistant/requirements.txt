@@ -1,0 +1,8 @@
+sentence-transformers==5.7.0
+chromadb==1.5.9
+langgraph==1.2.10
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+requests==2.32.3
+python-dotenv==1.0.1

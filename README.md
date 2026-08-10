@@ -1,5 +1,8 @@
 # Zepto Data & AI Platform — Capstone Project
 
+**Author:** Epparla Hruthik
+**Course:** [iitp_aimlt_2601910](https://students.masaischool.com/new-courses/227)
+
 An end-to-end AI/ML platform built as an incoming analytics-guild engineer at
 Zepto, made of three internally-linked modules living in one repository:
 

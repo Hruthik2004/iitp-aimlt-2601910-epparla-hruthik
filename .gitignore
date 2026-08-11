@@ -1,9 +1,40 @@
+# Python
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment / secrets
 .env
-data_pipeline/raw_books.csv
-data_pipeline/clean_books.csv
-data_pipeline/zepto.db
-support_assistant/chroma_db/
+.env.*
+!.env.example
+
+# macOS
 .DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ChromaDB local database
+support_assistant/chroma_db/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS temporary files
+*.tmp
